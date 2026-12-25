@@ -1,0 +1,29 @@
+{
+  "name": "test-data-agent",
+  "version": "1.0.0",
+  "description": "An AI agent that creates and checks booking test data using a local AI model (Ollama).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jayukanna/test-data-agent.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/jayukanna/test-data-agent/issues"
+  },
+  "homepage": "https://github.com/jayukanna/test-data-agent#readme",
+  "dependencies": {
+    "ollama": "^0.6.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
