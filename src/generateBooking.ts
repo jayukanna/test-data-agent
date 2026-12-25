@@ -50,7 +50,8 @@ async function main() {
     console.log(JSON.stringify(data.bookings, null, 2));
 
     const bookings: Booking[] = data.bookings;
-bookings[0].totalprice = -5; // temporary, to test the checker
+    
+
     for (const booking of bookings) {
         const result = isLabelCorrect(booking) ? '✅ PASS' : '❌ FAIL';
         console.log(result, booking.type, findProblems(booking));

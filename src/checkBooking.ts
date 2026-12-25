@@ -16,6 +16,7 @@ export function findProblems(booking: Booking): string[] {
   if (booking.firstname.trim() === '') problems.push('firstname is empty');
   if (booking.lastname.trim() === '') problems.push('lastname is empty');
   if (booking.totalprice < 0) problems.push('price is negative');
+  if (booking.totalprice > 50000) problems.push('price cannot be more than 50000');
   if (booking.checkout <= booking.checkin) problems.push('checkout is not after checkin');
 
   return problems;
