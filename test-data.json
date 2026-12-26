@@ -1,0 +1,38 @@
+[
+  {
+    "type": "valid",
+    "reason": "standard booking",
+    "firstname": "Rohan",
+    "lastname": "Pawar",
+    "totalprice": 500,
+    "depositpaid": true,
+    "checkin": "2027-01-01",
+    "checkout": "2027-01-04",
+    "apiStatus": 200,
+    "bookingId": 862
+  },
+  {
+    "type": "edge",
+    "reason": "one-letter name",
+    "firstname": "K",
+    "lastname": "Shetty",
+    "totalprice": 0,
+    "depositpaid": false,
+    "checkin": "2027-03-15",
+    "checkout": "2027-03-16",
+    "apiStatus": 200,
+    "bookingId": 876
+  },
+  {
+    "type": "invalid",
+    "reason": "negative price",
+    "firstname": "Akhil",
+    "lastname": "Gupta",
+    "totalprice": -500,
+    "depositpaid": true,
+    "checkin": "2027-02-17",
+    "checkout": "2027-02-19",
+    "apiStatus": 200,
+    "bookingId": 880
+  }
+]
